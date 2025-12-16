@@ -1,0 +1,60 @@
+
+INSERT INTO Product (name, description, price, category, stock) VALUES
+-- ===================== ENTRADAS =====================
+('Empanadas de Carne', 'Empanadas al horno, carne cortada a cuchillo, aceitunas y huevo', 2500.00, 'Entradas', 60),
+('Empanadas de Humita', 'Relleno de choclo cremoso y queso', 2400.00, 'Entradas', 45),
+('Provoleta Clásica', 'Queso provolone a la plancha con orégano y chimichurri', 7800.00, 'Entradas', 20),
+('Bruschettas Caprese', 'Pan de campo, tomate, albahaca y mozzarella fresca', 5200.00, 'Entradas', 30),
+('Bastones de Muzzarella', 'Rebozados con panko, salsa pomodoro casera', 5900.00, 'Entradas', 25),
+('Rabas a la Romana', 'Anillos de calamar fritos con alioli de limón', 9800.00, 'Entradas', 18),
+('Tabla de Fiambres', 'Selección de fiambres y quesos, pan de masa madre', 14900.00, 'Entradas', 12),
+('Sopa del Día', 'Crema de estación elaborada a diario', 4300.00, 'Entradas', 22),
+('Ensalada César Mini', 'Mix de verdes, crutrones, parmesano y aderezo clásico', 4900.00, 'Entradas', 28),
+('Tortilla de Papas', 'Al estilo español, jugosa, con cebolla', 6400.00, 'Entradas', 20),
+
+-- ===================== PLATOS PRINCIPALES =====================
+('Milanesa Napolitana', 'De ternera, salsa de tomate, jamón y muzzarella, con papas fritas', 139('Milanesa Napolitana', 'De ternera, salsa de tomate, jamón y muzzarella, con papas fritas', 13900.00, 'Platos Principales', 30),
+('Ravioles de Ricota y Nuez', 'Salsa fileto o crema, parmesano rallado', 12800.00, 'Platos Principales', 26),
+('Ñoquis de Papa', 'Salsa boloñesa larga cocción', 12500.00, 'Platos Principales', 24),
+('Risotto de Hongos', 'Arborio con portobellos y toque de parmesano', 14700.00, 'Platos Principales', 18),
+('Ojo de Bife 350g', 'A la parrilla, chimichurri, papas rústicas', 18900.00, 'Platos Principales', 16),
+('Pollo al Limón', 'Suprema grillada con vegetales asados', 13600.00, 'Platos Principales', 20),
+('Salmón Grillé', 'Con puré de batata y ensalada de hojas', 19900.00, 'Platos Principales', 14),
+('Lasagna Bolognesa', 'Capas de pasta fresca, ragú y bechamel', 15200.00, 'Platos Principales', 16),
+('Tallarines Caseros', 'Salsa pesto de albahaca y nuez', 11900.00, 'Platos Principales', 22),
+('Bondiola Braseada', 'Cocción lenta, puré de manzana y reducción de malta', 17400.00, 'Platos Principales', 15),
+
+-- ===================== POSTRES =====================
+('Flan Casero', 'Con dulce de leche y crema', 5200.00, 'Postres', 35),
+('Panqueques con Dulce de Leche', 'Doble panqueque, lluvia de azúcar impalpable', 5600.00, 'Postres', 28),
+('Volcán de Chocolate', 'Centro fundente, helado de crema americana', 6800.00, 'Postres', 20),
+('Cheesecake de Frutos Rojos', 'Base de galletas, coulis casero', 6400.00, 'Postres', 22),
+('Helado 2 Bochas', 'Sabores del día', 4500.00, 'Postres', 30),
+('Tiramisú', 'Clásico italiano con café y cacao', 6300.00, 'Postres', 18),
+('Budín de Pan', 'Con crema inglesa', 4800.00, 'Postres', 24),
+('Mousse de Maracuyá', 'Aireada, con crocante de almendras', 6100.00, 'Postres', 16),
+('Peras al Malbec', 'Reducción especiada, crema montada', 5900.00, 'Postres', 14),
+('Fruta de Estación', 'Selección fresca', 4200.00, 'Postres', 26),
+
+-- ===================== BEBIDAS =====================
+('Agua sin Gas 500ml', 'Agua mineral', 2200.00, 'Bebidas', 80),
+('Agua con Gas 500ml', 'Agua mineral gasificada', 2200.00, 'Bebidas', 80),
+('Gaseosa 354ml', 'Variedades: cola, lima-limón, pomelo', 2900.00, 'Bebidas', 75),
+('Jugo Natural de Naranja', 'Exprimido al momento', 4200.00, 'Bebidas', 40),
+('Limonada con Menta y Jengibre', 'Refrescante, con hielo', 4300.00, 'Bebidas', 45),
+('Cerveza Lager 473ml', 'Artesanal, bien fría', 5200.00, 'Bebidas', 60),
+('Cerveza IPA 473ml', 'Artesanal, lúpulo intenso', 5600.00, 'Bebidas', 50),
+('Copa de Vino Malbec', 'Vino tinto de la casa', 6100.00, 'Bebidas', 45),
+('Copa de Vino Chardonnay', 'Vino blanco de la casa', 6100.00, 'Bebidas', 45),
+('Café Doble', 'Blend de especialidad', 2600.00, 'Bebidas', 70),
+
+-- ===================== VEGGIE / PLANT-BASED =====================
+('Bowl Mediterráneo', 'Quinoa, garbanzos, tomate, pepino, olivas, tahini', 11900.00, 'Veggie', 25),
+('Hamburguesa Veggie', 'Medallón de legumbres, pan brioche, papas rústicas', 13200.00, 'Veggie', 22),
+('Wrap de Falafel', 'Falafel, hummus, vegetales frescos', 10800.00, 'Veggie', 26),
+('Tacos de Heura', 'Con pico de gallo y palta', 13900.00, 'Veggie', 18),
+('Risotto de Calabaza', 'Con salvia y semillas tostadas', 12900.00, 'Veggie', 20),
+('Penne al Pomodoro', 'Tomate, albahaca y oliva extra virgen', 11200.00, 'Veggie', 24),
+('Wok de Vegetales', 'Salteado con salsa de soja baja en sodio', 12100.00, 'Veggie', 20),
+('Ensalada Thai', 'Arroz jazmín, verduras crocantes, maní y lima', 11800.00, 'Veggie', 22),
+('Parrillada de Vegetales', 'Berenjena, zucchini, morrón, cebolla, hongos', 12500.00, 'Veggie', 18),
